@@ -35,28 +35,28 @@ const ADDRESS_PREFIXES = {
       pubkey: ['m', 'n'],
       script: '2',
     },
-    bech32: 'tb1',
+    bech32: 'tbe1',
   },
   testnet4: {
     base58: {
       pubkey: ['m', 'n'],
       script: '2',
     },
-    bech32: 'tb1',
+    bech32: 'tbe1',
   },
   signet: {
     base58: {
       pubkey: ['m', 'n'],
       script: '2',
     },
-    bech32: 'tb1',
+    bech32: 'tbe1',
   },
   regtest: {
     base58: {
       pubkey: ['m', 'n'],
       script: '2',
     },
-    bech32: 'bcrt1',
+    bech32: 'rbe1',
   },
   liquid: {
     base58: {

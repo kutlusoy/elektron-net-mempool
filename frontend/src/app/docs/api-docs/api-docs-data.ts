@@ -2711,11 +2711,11 @@ export const restApiDocsData = [
 }`
         },
         codeSampleTestnet: {
-          esModule: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          commonJS: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          curl: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
+          esModule: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          commonJS: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          curl: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
           response: `{
-  address: "tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee",
+  address: "tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd",
   chain_stats: {
     funded_txo_count: 6747,
     funded_txo_sum: 84313783821,
@@ -2850,9 +2850,9 @@ export const restApiDocsData = [
 ]`
         },
         codeSampleTestnet: {
-          esModule: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          commonJS: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          curl: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
+          esModule: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          commonJS: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          curl: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
           response: `[
     {
       txid: "3e6afd67862ce9fe3eb55268a3107f495415ff1b5d1933c928507e9bdf7a21e6",
@@ -3003,9 +3003,9 @@ export const restApiDocsData = [
 ],`
         },
         codeSampleTestnet: {
-          esModule: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          commonJS: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          curl: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
+          esModule: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          commonJS: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          curl: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
           response: `[
   {
     txid: "3e6afd67862ce9fe3eb55268a3107f495415ff1b5d1933c928507e9bdf7a21e6",
@@ -3150,9 +3150,9 @@ export const restApiDocsData = [
 ]`
         },
         codeSampleTestnet: {
-          esModule: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          commonJS: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
-          curl: [`tb1qp0we5epypgj4acd2c4au58045ruud2pd6heuee`],
+          esModule: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          commonJS: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
+          curl: [`tbe1qp0we5epypgj4acd2c4au58045ruud2pd8v70kd`],
           response: `[
   {
     txid: "16cd9bbc6b62313a22d16671fa559aec6bf581df8b5853d37775c84b0fddfa90",
@@ -3277,9 +3277,9 @@ export const restApiDocsData = [
 ]`
         },
         codeSampleTestnet: {
-          esModule: [`tb1q4kgratttzjvkxfmgd95z54qcq7y6hekdm3w56u`],
-          commonJS: [`tb1q4kgratttzjvkxfmgd95z54qcq7y6hekdm3w56u`],
-          curl: [`tb1q4kgratttzjvkxfmgd95z54qcq7y6hekdm3w56u`],
+          esModule: [`tbe1q4kgratttzjvkxfmgd95z54qcq7y6hekdx2f84g`],
+          commonJS: [`tbe1q4kgratttzjvkxfmgd95z54qcq7y6hekdx2f84g`],
+          curl: [`tbe1q4kgratttzjvkxfmgd95z54qcq7y6hekdx2f84g`],
           response: `[
   {
     txid: "c404bc4ba89e9423ff772cb45268ba6fba8b713f809484c1216f1a657aafa088",
@@ -3296,9 +3296,9 @@ export const restApiDocsData = [
 ]`
         },
         codeSampleSignet: {
-          esModule: [`tb1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dqwc3ckt`],
-          commonJS: [`tb1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dqwc3ckt`],
-          curl: [`tb1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dqwc3ckt`],
+          esModule: [`tbe1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dq7nr57c`],
+          commonJS: [`tbe1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dq7nr57c`],
+          curl: [`tbe1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dq7nr57c`],
           response: `[
   {
     txid: "c56a054302df8f8f80c5ac6b86b24ed52bf41d64de640659837c56bc33d10c9e",
@@ -3386,10 +3386,10 @@ export const restApiDocsData = [
 }`
         },
         codeSampleTestnet: {
-          curl: [`tb1q4kgratttzjvkxfmgd95z54qcq7y6hekdm3w56u`],
+          curl: [`tbe1q4kgratttzjvkxfmgd95z54qcq7y6hekdx2f84g`],
           response: `{
   isvalid: true,
-  address: "tb1q4kgratttzjvkxfmgd95z54qcq7y6hekdm3w56u",
+  address: "tbe1q4kgratttzjvkxfmgd95z54qcq7y6hekdx2f84g",
   scriptPubKey: "0014ad903ead6b149963276869682a54180789abe6cd",
   isscript: false,
   iswitness: true,
@@ -3398,10 +3398,10 @@ export const restApiDocsData = [
 }`
         },
         codeSampleSignet: {
-          curl: [`tb1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dqwc3ckt`],
+          curl: [`tbe1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dq7nr57c`],
           response: `{
   isvalid: true,
-  address: "tb1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dqwc3ckt",
+  address: "tbe1pu8ysre22dcl6qy5m5w7mjwutw73w4u24slcdh4myq06uhr6q29dq7nr57c",
   scriptPubKey: "5120e1c901e54a6e3fa0129ba3bdb93b8b77a2eaf15587f0dbd76403f5cb8f40515a",
   isscript: true,
   iswitness: true,
@@ -4090,9 +4090,9 @@ export const restApiDocsData = [
     "avgFee": 0,
     "avgFeeRate": 0,
     "coinbaseRaw": "03f1d100",
-    "coinbaseAddress": "tb1pqk4mdqzp8kpu2g6nrahwd9j0muacyjfadk99tvmpf5vqya8rt5fq2dxx99",
+    "coinbaseAddress": "tbe1pqk4mdqzp8kpu2g6nrahwd9j0muacyjfadk99tvmpf5vqya8rt5fq6x52dk",
     "coinbaseAddresses": [
-      "tb1pqk4mdqzp8kpu2g6nrahwd9j0muacyjfadk99tvmpf5vqya8rt5fq2dxx99"
+      "tbe1pqk4mdqzp8kpu2g6nrahwd9j0muacyjfadk99tvmpf5vqya8rt5fq6x52dk"
     ],
     "coinbaseSignature": "OP_PUSHNUM_1 OP_PUSHBYTES_32 05abb680413d83c523531f6ee6964fdf3b82493d6d8a55b3614d180274e35d12",
     "coinbaseSignatureAscii": "...",
@@ -5269,9 +5269,9 @@ export const restApiDocsData = [
       "avgFee": 0,
       "avgFeeRate": 0,
       "coinbaseRaw": "0317d200",
-      "coinbaseAddress": "tb1p95clr67qe8s3l27nd2cry22fdhmque3fgze08urhc099pml0rwmqddz08l",
+      "coinbaseAddress": "tbe1p95clr67qe8s3l27nd2cry22fdhmque3fgze08urhc099pml0rwmqaxsr0v",
       "coinbaseAddresses": [
-        "tb1p95clr67qe8s3l27nd2cry22fdhmque3fgze08urhc099pml0rwmqddz08l"
+        "tbe1p95clr67qe8s3l27nd2cry22fdhmque3fgze08urhc099pml0rwmqaxsr0v"
       ],
       "coinbaseSignature": "OP_PUSHNUM_1 OP_PUSHBYTES_32 2d31f1ebc0c9e11fabd36ab03229496df60e662940b2f3f077c3ca50efef1bb6",
       "coinbaseSignatureAscii": "...",
@@ -5503,7 +5503,7 @@ export const restApiDocsData = [
     "utxoset_change": 2,
     "utxoset_size": null,
     "coinbase_raw": "03a08601",
-    "coinbase_address": "tb1psfjl80vk0yp3agcq6ylueas29rau00mfq90mhejerpgccg33xhasd9gjyd",
+    "coinbase_address": "tbe1psfjl80vk0yp3agcq6ylueas29rau00mfq90mhejerpgccg33xhasaw67v7",
     "coinbase_signature": "OP_PUSHNUM_1 OP_PUSHBYTES_32 8265f3bd9679031ea300d13fccf60a28fbc7bf69015fbbe65918518c223135fb",
     "coinbase_signature_ascii": "\u0003 �\u0001",
     "pool_slug": "unknown",

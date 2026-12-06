@@ -6,7 +6,7 @@ This fork derives from [mempool/mempool](https://github.com/mempool/mempool) (me
 
 Elektron-Net-specific changes in this fork:
 
-- Mainnet bech32 address prefix `be1` (Elektron Net's own HRP) instead of Bitcoin's `bc1`. Legacy base58 address prefixes are unchanged from Bitcoin mainnet, since Elektron Net reuses them — this fork does not rely on the base58 prefix alone to distinguish networks.
+- Mainnet bech32 address prefix `be1` (Elektron Net's own HRP) instead of Bitcoin's `bc1`. The test networks use `tbe1` (Testnet, Testnet4, Signet) and `rbe1` (regtest) instead of `tb1` and `bcrt1`. Legacy base58 address prefixes are unchanged from Bitcoin mainnet, since Elektron Net reuses them — this fork does not rely on the base58 prefix alone to distinguish networks.
 - Difficulty adjustment and halving math updated for Elektron Net's 60-second block target (2016-block retarget window, 2,102,400-block halving interval, 5 ELEK genesis subsidy).
 - Currency unit display renamed: BTC → ELEK, sats → lep, following Elektron Net's `CURRENCY_UNIT`/`CURRENCY_ATOM` naming.
 - Fiat price feed and the paid Accelerator/Services integrations are disabled by default (no market data or commercial services exist for ELEK yet).
