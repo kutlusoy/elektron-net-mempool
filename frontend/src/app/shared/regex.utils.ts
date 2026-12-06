@@ -53,11 +53,11 @@ const ADDRESS_CHARS: {
       + BASE58_CHARS
       + `{33,34}`, // m|n is 34 length, 2 is 35 length (We match the first letter separately)
     bech32: `(?:`
-        + `tb1` // Starts with tb1
+        + `tbe1` // Starts with tbe1 (Elektron Net test network bech32 HRP)
         + BECH32_CHARS_LW
         + `{6,100}` // As per bech32, 6 char checksum is minimum
       + `|`
-        + `TB1` // All upper case version
+        + `TBE1` // All upper case version
         + BECH32_CHARS_UP
         + `{6,100}`
       + `)`,
@@ -67,11 +67,11 @@ const ADDRESS_CHARS: {
       + BASE58_CHARS
       + `{33,34}`, // m|n is 34 length, 2 is 35 length (We match the first letter separately)
     bech32: `(?:`
-        + `tb1` // Starts with tb1
+        + `tbe1` // Starts with tbe1 (Elektron Net test network bech32 HRP)
         + BECH32_CHARS_LW
         + `{6,100}` // As per bech32, 6 char checksum is minimum
       + `|`
-        + `TB1` // All upper case version
+        + `TBE1` // All upper case version
         + BECH32_CHARS_UP
         + `{6,100}`
       + `)`,
@@ -81,11 +81,11 @@ const ADDRESS_CHARS: {
       + BASE58_CHARS
       + `{33,34}`,
     bech32: `(?:`
-        + `tb1` // Starts with tb1
+        + `tbe1` // Starts with tbe1 (Elektron Net test network bech32 HRP)
         + BECH32_CHARS_LW
         + `{6,100}`
       + `|`
-        + `TB1` // All upper case version
+        + `TBE1` // All upper case version
         + BECH32_CHARS_UP
         + `{6,100}`
       + `)`,
@@ -95,11 +95,11 @@ const ADDRESS_CHARS: {
       + BASE58_CHARS
       + `{33,34}`,
     bech32: `(?:`
-        + `bcrt1` // Starts with bcrt1
+        + `rbe1` // Starts with rbe1 (Elektron Net regtest bech32 HRP)
         + BECH32_CHARS_LW
         + `{6,100}`
       + `|`
-        + `BCRT1` // All upper case version
+        + `RBE1` // All upper case version
         + BECH32_CHARS_UP
         + `{6,100}`
       + `)`,

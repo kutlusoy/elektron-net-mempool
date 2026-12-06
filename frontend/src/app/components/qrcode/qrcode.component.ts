@@ -54,8 +54,8 @@ export class QrcodeComponent implements AfterViewInit {
     const address = this.data;
     if (
       this.data.indexOf('be1') === 0 ||
-      this.data.indexOf('tb1') === 0 ||
-      this.data.indexOf('bcrt1') === 0
+      this.data.indexOf('tbe1') === 0 ||
+      this.data.indexOf('rbe1') === 0
     ) {
       address.toUpperCase();
     }
